@@ -40,7 +40,7 @@ jobs:
 
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '1.27'
+          go-version-file: adapters/http1/go-nethttp/go.mod
           cache-dependency-path: adapters/http1/go-nethttp/go.sum
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
